@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jakartaee.org/jsf/html"
+      xmlns:f="http://xmlns.jakartaee.org/jsf/core">
+<h:head><title>Novo Agendamento</title></h:head>
+<h:body>
+  <h:form>
+    <h:panelGrid columns="2">
+      <h:outputLabel value="Profissional:" />
+      <h:inputText value="#{agendamentoBean.profissionalId}" />
+
+      <h:outputLabel value="Data (YYYY-MM-DD):" />
+      <h:inputText value="#{agendamentoBean.data}" />
+
+      <h:outputLabel value="Hora (HH:MM):" />
+      <h:inputText value="#{agendamentoBean.hora}" />
+    </h:panelGrid>
+    <h:commandButton value="Agendar" action="#{agendamentoBean.criar}" />
+    <h:messages />
+  </h:form>
+</h:body>
+</html>
